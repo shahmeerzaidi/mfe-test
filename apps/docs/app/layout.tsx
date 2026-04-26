@@ -1,5 +1,6 @@
 import "@repo/ui/styles.css";
 import "./globals.css";
+import { Header } from "@repo/ui";
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 
@@ -17,7 +18,11 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={geist.className}>{children}</body>
+      <body className={geist.className}>
+        <Header />
+        {children}
+      </body>
     </html>
   );
 }
+
